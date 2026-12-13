@@ -1,0 +1,27 @@
+---
+layout: default
+title: Blog
+description: Dev logs and news from Silly Rabbit Studios about Kingdoms of Veloria, GW2 Citadel and our other projects.
+---
+<div class="container page-wrap with-sidebar">
+  <div>
+    <div class="panel list-head"><h1 class="pill-title">Latest News</h1></div>
+    {% for post in site.posts %}
+    <article class="panel post-row{% unless post.image and post.image != site.logo %} no-image{% endunless %}">
+      {% if post.image and post.image != site.logo %}
+      <a class="post-row-media" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+        <img src="{{ post.image | relative_url }}" alt="" loading="lazy">
+        <span class="date-badge">{{ post.date | date: '%B %-d, %Y' }}</span>
+      </a>
+      {% endif %}
+      <div class="post-row-body">
+        <p class="post-meta"><span class="tag">Dev log</span>{% unless post.image and post.image != site.logo %} <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%B %-d, %Y' }}</time>{% endunless %}</p>
+        <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+        <p>{{ post.excerpt | strip_html | truncatewords: 30, '…' }}</p>
+        <a class="btn btn-small" href="{{ post.url | relative_url }}">Read more<span class="sr-only">: {{ post.title }}</span></a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  {% include sidebar.html %}
+</div>

@@ -1,0 +1,59 @@
+---
+layout: default
+title: Home
+body_class: home
+description: Silly Rabbit Studios makes cozy, community-driven games, worlds and tools, starting with Kingdoms of Veloria.
+image: /assets/images/veloria-castle-islet.jpg
+---
+<section class="hero">
+  <img class="hero-bg" src="{{ '/assets/images/veloria-castle-islet.jpg' | relative_url }}" alt="A castle on a rocky islet across turquoise water in Kingdoms of Veloria">
+  <div class="hero-inner">
+    <h1>Indie games, worlds and tools</h1>
+    <p>We build cozy, community-driven worlds, starting with Kingdoms of Veloria. Come see what the Silly Rabbit crew is up to.</p>
+    <div class="buttons center">
+      <a class="btn" href="{{ '/our-projects/' | relative_url }}">See our projects</a>
+      <a class="btn btn-outline-light" href="{{ '/blog/' | relative_url }}">Read the blog</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">What we’re making</h2>
+  <div class="cards">
+    <article class="card">
+      <img src="{{ '/assets/images/veloria-harbor-bay.jpg' | relative_url }}" alt="The harbor bay" loading="lazy">
+      <h3>Kingdoms of Veloria</h3>
+      <p>A multiplayer roleplay world on Skyrim, and a new version taking shape in Unreal Engine.</p>
+      <div class="buttons"><a class="btn" href="https://kingdomsofveloria.com/" target="_blank" rel="noopener">Visit kingdomsofveloria.com</a></div>
+    </article>
+    <article class="card">
+      <img src="{{ '/assets/images/veloria-train.jpg' | relative_url }}" alt="Riding the train" loading="lazy">
+      <h3>GW2 Citadel</h3>
+      <p>A community project for Guild Wars 2 players: a home base for guild tools and get-togethers.</p>
+      <p class="more"><a href="https://github.com/Silly-Rabbit-Games-Studio/GW2Citadel">See it on GitHub →</a></p>
+    </article>
+    <article class="card">
+      <img src="{{ '/assets/images/veloria-hospital-mirror.jpg' | relative_url }}" alt="The healer's mirror, with a rabbit friend" loading="lazy">
+      <h3>Silly Rabbit Music Player</h3>
+      <p>A simple, friendly desktop music player for your own music library.</p>
+      <p class="more"><a href="https://github.com/Silly-Rabbit-Games-Studio/silly-rabbit-music-player">See it on GitHub →</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="section alt">
+  <h2 class="section-title">Latest from the blog</h2>
+  <div class="post-grid">
+    {% for post in site.posts limit:3 %}{% include post-card.html post=post words=22 %}{% endfor %}
+  </div>
+  <div class="buttons center"><a class="btn" href="{{ '/blog/' | relative_url }}">All blog posts</a></div>
+</section>
+
+<section class="section cta">
+  <h2 class="section-title">Come hang out with us</h2>
+  <p>Follow along, share ideas and see work in progress first.</p>
+  <div class="buttons center">
+    <a class="btn" href="https://discord.gg/DKCpapfFCh">Join our Discord</a>
+    <a class="btn btn-outline-dark" href="{{ '/community/' | relative_url }}">More ways to connect</a>
+  </div>
+</section>

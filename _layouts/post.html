@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<div class="container page-wrap with-sidebar">
+  <div>
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> <span aria-hidden="true">»</span> <a href="{{ '/blog/' | relative_url }}">Blog</a> <span aria-hidden="true">»</span> {{ page.title }}</nav>
+    <article class="panel prose post">
+      {% if page.image and page.image != site.logo %}<img class="page-hero" src="{{ page.image | relative_url }}" alt="{{ page.image_alt }}">{% endif %}
+      <p class="post-meta"><span class="tag">Dev log</span> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time></p>
+      <h1>{{ page.title }}</h1>
+      {{ content }}
+    </article>
+    <nav class="post-nav panel" aria-label="More posts">
+      {% if page.previous %}<a class="prev" href="{{ page.previous.url | relative_url }}"><small>← Previous post</small>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+      {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><small>Next post →</small>{{ page.next.title }}</a>{% endif %}
+    </nav>
+  </div>
+  {% include sidebar.html %}
+</div>

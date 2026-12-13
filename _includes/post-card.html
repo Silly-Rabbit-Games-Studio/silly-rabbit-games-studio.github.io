@@ -1,0 +1,16 @@
+{%- assign p = include.post -%}
+<article class="post-card">
+  <a class="post-card-media" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
+    {%- if p.image and p.image != site.logo -%}
+    <img src="{{ p.image | relative_url }}" alt="" loading="lazy">
+    {%- else -%}
+    <span class="post-card-placeholder"><img src="{{ '/assets/images/silly-rabbit-icon-192.png' | relative_url }}" alt="" loading="lazy"></span>
+    {%- endif -%}
+  </a>
+  <div class="post-card-body">
+    <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%B %-d, %Y' }}</time>
+    <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+    <p>{{ p.excerpt | strip_html | truncatewords: include.words, '…' }}</p>
+    <a class="more" href="{{ p.url | relative_url }}">Read more<span class="sr-only">: {{ p.title }}</span> →</a>
+  </div>
+</article>

@@ -1,0 +1,59 @@
+title: Silly Rabbit Studios
+tagline: Indie games, worlds and tools from the Silly Rabbit crew
+description: >-
+  Silly Rabbit Studios is a small independent studio making games, worlds and
+  tools for the communities we love, including Kingdoms of Veloria, GW2 Citadel
+  and the Silly Rabbit Music Player.
+url: https://silly-rabbit-games-studio.github.io
+baseurl: ""
+lang: en
+logo: /assets/images/silly-rabbit-icon-512.png
+
+# Posts live at /blog/<slug>/
+permalink: /blog/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# All of these are on the GitHub Pages plugin whitelist.
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-redirect-from
+
+feed:
+  path: blog/feed.xml
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { image: /assets/images/silly-rabbit-icon-512.png }
+
+social_links:
+  - { name: Discord, url: "https://discord.gg/DKCpapfFCh" }
+  - { name: GitHub, url: "https://github.com/Silly-Rabbit-Games-Studio" }
+  - { name: YouTube, url: "https://www.youtube.com/@SpecialSpecter7314" }
+  - { name: Facebook, url: "https://www.facebook.com/HyrulesLight" }
+  - { name: Kingdoms of Veloria, url: "https://kingdomsofveloria.com/" }
+
+nav:
+  - { title: Home, url: / }
+  - { title: Our Projects, url: /our-projects/ }
+  - { title: Blog, url: /blog/ }
+  - { title: About the studio, url: /about-the-studio/ }
+  - { title: Community, url: /community/ }
+
+exclude:
+  - README.md
+  - docs/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .bundle/
+
+# No theme: the site has its own layouts and CSS.
+theme: null
