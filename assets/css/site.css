@@ -212,3 +212,6 @@ h1, h2, h3, h4 { font-family: var(--heading); font-weight: 600; color: var(--ink
   .post-nav .next { text-align: left; }
   .footer-cols { padding-top: 40px; }
 }
+
+/* App screenshots: show the top-left of the window, not a centered crop */
+.card > img.shot { object-position: top left; background: #111827; }

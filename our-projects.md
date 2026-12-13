@@ -2,7 +2,7 @@
 layout: page
 title: Our Projects
 permalink: /our-projects/
-description: Kingdoms of Veloria, Kingdoms of Veloria in Unreal, GW2 Citadel and the Silly Rabbit Music Player.
+description: Kingdoms of Veloria (Skyrim and Unreal), Rabbit Run Companion for Guild Wars 2, and the Silly Rabbit Music Player.
 image: /assets/images/veloria-train.jpg
 image_alt: Riding the train in Kingdoms of Veloria (Unreal, in development)
 ---
@@ -11,7 +11,9 @@ Here's what the Silly Rabbit crew is working on. Everything below is a work in p
 
 ## Kingdoms of Veloria
 
-A multiplayer roleplay world built on Skyrim. Kingdoms of Veloria is a place to make a character, find your people and tell stories together in a shared land.
+A multiplayer roleplay world built on Skyrim with SkyMP. Kingdoms of Veloria is a place to make a character, find your people and tell stories together in a shared land.
+
+Where it's at: players can join the server, create a character and come back to the same character later. Next up: testing several players in the world together, and a proper character select screen. The website at kingdomsofveloria.com has accounts with Discord sign-in, forums and a wiki, and it now runs on our own server.
 
 <div class="buttons"><a class="btn" href="https://kingdomsofveloria.com/" target="_blank" rel="noopener">Visit kingdomsofveloria.com</a></div>
 
@@ -19,7 +21,7 @@ A multiplayer roleplay world built on Skyrim. Kingdoms of Veloria is a place to 
 
 ## Kingdoms of Veloria in Unreal
 
-In development. We're rebuilding Veloria as its own world in Unreal Engine. So far that includes a harbor town, a castle on its own little islet, a hospital, a train, busy cargo docks and wildlife roaming the land (yes, there are otters).
+In development, and planned for after the Skyrim release. We're building Veloria as its own world in Unreal Engine, using only our own assets. So far there's a harbor town, a castle on its own little islet, a train with three stops, a hospital where you can re-style your character, cargo docks, swimming, and animal townsfolk (yes, there are otters and badgers).
 
 <div class="gallery">
   <figure><img src="/assets/images/veloria-train.jpg" alt="Riding the train" loading="lazy"></figure>
@@ -29,14 +31,32 @@ In development. We're rebuilding Veloria as its own world in Unreal Engine. So f
 
 [Read the Unreal roadmap and first development photos](/blog/kingdoms-of-veloria-unreal-roadmap-and-first-development-photos/)
 
-## GW2 Citadel
+## Rabbit Run Companion
 
-A community project for Guild Wars 2 players: a home base for guild tools and get-togethers. An update is in development.
+A companion app for Guild Wars 2 (it used to be called GW2 Citadel). It comes with its own arcDPS plugin built in and shows:
 
-[GW2 Citadel on GitHub](https://github.com/Silly-Rabbit-Games-Studio/GW2Citadel)
+- damage meters, with pets and summons folded into their owner
+- healing done and received, boons and boon uptime
+- a live map that follows you, with zoom (WvW too)
+
+In PvE the meters show you and your party or squad; in WvW and PvP they also show enemy players. The app keeps its plugin up to date by itself after game updates.
+
+<figure><img src="/assets/images/rabbit-run-companion-meters.png" alt="Rabbit Run Companion's damage meter with player names hidden" loading="lazy"></figure>
+
+<div class="buttons"><a class="btn" href="https://github.com/Silly-Rabbit-Games-Studio/RabbitRunCompanion/releases/latest">Download v0.0.0.1</a></div>
+
+[Rabbit Run Companion on GitHub](https://github.com/Silly-Rabbit-Games-Studio/RabbitRunCompanion)
 
 ## Silly Rabbit Music Player
 
-A simple, friendly desktop music player for your own music library. Small, quick and made by us.
+One Windows app for listening, watching and streaming. It brings together our older CTC Player, the Citadel Music Player and a recording studio:
+
+- **Music**: play your own music and videos, with a Winamp-style deck, a live spectrum visualizer, and Mini and Boss modes
+- **Watch**: your favorite music and video sites in one place, with the same controls
+- **Studio**: record or stream, OBS-style, and send the player's audio to Discord or your stream
+
+<figure><img src="/assets/images/silly-rabbit-music-player.png" alt="The Music tab of Silly Rabbit Music Player" loading="lazy"></figure>
+
+<div class="buttons"><a class="btn" href="https://github.com/Silly-Rabbit-Games-Studio/silly-rabbit-music-player/releases/latest">Download v3.0.0</a></div>
 
 [Silly Rabbit Music Player on GitHub](https://github.com/Silly-Rabbit-Games-Studio/silly-rabbit-music-player)
