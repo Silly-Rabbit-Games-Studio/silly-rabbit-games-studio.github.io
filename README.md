@@ -1,6 +1,6 @@
-# Silly Rabbit Studios website
+# Silly Rabbit Gaming website
 
-The source of https://silly-rabbit-games-studio.github.io, the home of Silly Rabbit Studios: our projects, dev blog and community links.
+The source of https://silly-rabbit-games-studio.github.io, the home of Silly Rabbit Gaming: our projects, dev blog and community links.
 
 It is a plain [Jekyll](https://jekyllrb.com/) site. GitHub Pages builds it by itself every time something is committed to `main`, so there is nothing to install to keep it running.
 
@@ -11,7 +11,7 @@ It is a plain [Jekyll](https://jekyllrb.com/) site. GitHub Pages builds it by it
 | `_posts/` | Blog posts, one Markdown file each, named `YYYY-MM-DD-slug.md` |
 | `_drafts/TEMPLATE.md` | Copy this to start a new post |
 | `index.html` | Home page |
-| `our-projects.md`, `about-the-studio.md`, `community.html`, `privacy-policy.md` | The other pages |
+| `our-projects.md`, `veloria.md`, `about-the-studio.md`, `community.html`, `privacy-policy.md` | The other pages |
 | `blog/index.html` | The blog list |
 | `_layouts/`, `_includes/` | Page templates, header, footer, sidebar |
 | `assets/css/site.css` | All the styling (gold, cream and navy; Fredoka and Nunito) |

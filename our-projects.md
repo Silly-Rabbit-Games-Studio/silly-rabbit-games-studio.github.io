@@ -15,7 +15,7 @@ A multiplayer roleplay world built on Skyrim with SkyMP. Kingdoms of Veloria is 
 
 Where it's at: players can join the server, create a character and come back to the same character later. Next up: testing several players in the world together, and a proper character select screen. The website at kingdomsofveloria.com has accounts with Discord sign-in, forums and a wiki, and it now runs on our own server.
 
-<div class="buttons"><a class="btn" href="https://kingdomsofveloria.com/" target="_blank" rel="noopener">Visit kingdomsofveloria.com</a></div>
+<div class="buttons"><a class="btn" href="/veloria/">More about Kingdoms of Veloria</a></div>
 
 [Launcher on GitHub](https://github.com/Silly-Rabbit-Games-Studio/veloria-skyrim-launcher)
 
