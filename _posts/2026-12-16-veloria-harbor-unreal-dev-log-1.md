@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Veloria Harbor (Unreal) | Dev Log #1"
-date: 2026-12-16 08:30:00 -0600
+date: 2026-12-16 07:55:00 -0600
 excerpt: "We rebuilt the Unreal harbor with only our own assets, going from about 117 GB to about 230 MB, and added a hospital, a train, the Cargo Docks and swimming."
 image: /assets/images/devlog1-unreal-hospital.jpg
 image_alt: "The hospital in Veloria Harbor (Unreal, in development)"
