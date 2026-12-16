@@ -1,4 +1,4 @@
-/* Silly Rabbit Studios: site styles (gold / cream / navy, Fredoka + Nunito) */
+/* Silly Rabbit Gaming: site styles (gold / cream / navy, Fredoka + Nunito) */
 
 @font-face { font-family: "Fredoka"; font-weight: 500; font-display: swap; src: url("../fonts/fredoka-latin-500-normal.woff2") format("woff2"); }
 @font-face { font-family: "Fredoka"; font-weight: 600; font-display: swap; src: url("../fonts/fredoka-latin-600-normal.woff2") format("woff2"); }
@@ -121,6 +121,7 @@ h1, h2, h3, h4 { font-family: var(--heading); font-weight: 600; color: var(--ink
 .prose figure { margin: 24px 0; }
 .prose figcaption { font-size: 14px; color: #6b6f7a; margin-top: 8px; }
 .page-hero { width: 100%; max-height: 460px; object-fit: cover; border-radius: 12px; margin-bottom: 22px; }
+.img-note { font-size: 14px; color: #6b6f7a; }
 .post-meta { display: flex; align-items: center; gap: 12px; font-size: 14px; margin: 0 0 6px; color: #6b6f7a; }
 .tag { background: var(--gold); color: #fff; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 3px 10px; border-radius: 3px; }
 .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 22px 0; }

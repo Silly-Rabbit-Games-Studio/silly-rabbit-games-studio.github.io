@@ -2,13 +2,13 @@
 layout: page
 title: Privacy Policy
 permalink: /privacy-policy/
-description: How the Silly Rabbit Studios website handles your data.
+description: How the Silly Rabbit Gaming website handles your data.
 sitemap: true
 ---
 
 ## Who we are
 
-This is the website of Silly Rabbit Studios, an independent game studio. Our website address is https://silly-rabbit-games-studio.github.io.
+This is the website of Silly Rabbit Gaming, an independent game studio. Our website address is https://silly-rabbit-games-studio.github.io.
 
 ## What this site collects
 

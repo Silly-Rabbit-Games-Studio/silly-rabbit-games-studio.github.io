@@ -1,7 +1,7 @@
-title: Silly Rabbit Studios
+title: Silly Rabbit Gaming
 tagline: Indie games, worlds and tools from the Silly Rabbit crew
 description: >-
-  Silly Rabbit Studios is a small independent studio making games, worlds and
+  Silly Rabbit Gaming is a small independent studio making games, worlds and
   tools for the communities we love, including Kingdoms of Veloria, Rabbit Run Companion
   and the Silly Rabbit Music Player.
 url: https://silly-rabbit-games-studio.github.io
@@ -43,6 +43,7 @@ social_links:
 nav:
   - { title: Home, url: / }
   - { title: Our Projects, url: /our-projects/ }
+  - { title: Kingdoms of Veloria, url: /veloria/ }
   - { title: Blog, url: /blog/ }
   - { title: About the studio, url: /about-the-studio/ }
   - { title: Community, url: /community/ }
