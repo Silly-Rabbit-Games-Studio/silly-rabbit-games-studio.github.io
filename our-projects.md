@@ -7,7 +7,7 @@ image: /assets/images/veloria-train.jpg
 image_alt: Riding the train in Kingdoms of Veloria (Unreal, in development)
 ---
 
-Here's what the Silly Rabbit crew is working on. Everything below is a work in progress, so details may change as we build. Come say hi on [Discord](https://discord.gg/DKCpapfFCh) if you want to follow along.
+Here's what the Silly Rabbit crew is working on. Everything below is a work in progress, so details may change as we build. Come say hi on [Discord](https://discord.gg/DfPQ6n4bhh) if you want to follow along.
 
 ## Kingdoms of Veloria
 

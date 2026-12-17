@@ -52,7 +52,7 @@ Below the second `---`, write normally. A few handy bits:
 | An empty line between paragraphs | A new paragraph |
 | `## Heading` | A heading |
 | `**bold**` | **bold** |
-| `[Discord](https://discord.gg/DKCpapfFCh)` | A link |
+| `[Discord](https://discord.gg/DfPQ6n4bhh)` | A link |
 | `- item` at the start of lines | A bullet list |
 | `![What it shows](/assets/images/harbor-sunset.jpg)` | A picture in the text |
 
