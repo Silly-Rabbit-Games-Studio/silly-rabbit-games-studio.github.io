@@ -21,6 +21,6 @@ Current projects:
 - GW2 Citadel — in development
 - Silly Rabbit Music Player — in development
 
-- Follow us on [Discord](https://discord.gg/DKCpapfFCh)
+- Follow us on [Discord](https://discord.gg/DfPQ6n4bhh)
 - Main site: [kingdomsofveloria.com](https://kingdomsofveloria.com)
 - Code: [GitHub](https://github.com/Silly-Rabbit-Games-Studio)

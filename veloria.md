@@ -13,7 +13,7 @@ Kingdoms of Veloria is our multiplayer roleplay server for Skyrim, built with Sk
 
 <div class="buttons">
   <a class="btn" href="https://kingdomsofveloria.com/" target="_blank" rel="noopener">Visit kingdomsofveloria.com</a>
-  <a class="btn btn-outline-dark" href="https://discord.gg/DKCpapfFCh">Join our Discord</a>
+  <a class="btn btn-outline-dark" href="https://discord.gg/DfPQ6n4bhh">Join our Discord</a>
 </div>
 
 The Skyrim server has its own website. That's where you'll find accounts, the forums and the wiki.
